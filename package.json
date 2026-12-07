@@ -13,7 +13,7 @@
     "@element-plus/icons-vue": "^2.3.2",
     "@vitejs/plugin-vue": "^6.1.1",
     "axios": "1.22.0",
-    "element-plus": "^2.14.8",
+    "element-plus": "^2.14.9",
     "septigram-calendar-jp": "^0.3.3",
     "unicode-properties": "2.0.2",
     "vue": "^3.5.46",
